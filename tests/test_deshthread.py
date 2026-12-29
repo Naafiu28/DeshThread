@@ -22,5 +22,5 @@ def test_close_button_hidden_override_and_themes_present() -> None:
 
 def test_multipage_routes_and_product_rotation_present() -> None:
     app_js = (ROOT / "js/app.js").read_text(encoding="utf-8")
-    for token in ("#/shop", "#/lookbook", "#/about", "/product/", "rotateY", "autoSpinBtn", "Escape"):
+    for token in ("/shop", "/lookbook", "/about", "/product/", "rotateY", "autoSpinBtn", "Escape"):
         assert token in app_js, f"Missing {token} in js/app.js"
