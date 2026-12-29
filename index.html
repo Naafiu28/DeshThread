@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>DeshThread — Bangladesh Fashion &amp; Clothing Store</title>
+  <meta name="description" content="DeshThread — Contemporary Bangladeshi fashion, clothing, panjabi, streetwear &amp; accessories with Cash on Delivery nationwide." />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Announcement Bar -->
+  <div class="announcement">
+    NATIONWIDE CASH ON DELIVERY &nbsp;•&nbsp; FREE SHIPPING OVER ৳2,500 &nbsp;•&nbsp; 1–2 DAYS IN DHAKA &nbsp;•&nbsp; 7-DAY EASY SIZE EXCHANGE
+  </div>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <span class="brand-mark">DT</span>
+        <div>
+          <span class="brand-name">DeshThread</span>
+          <span class="brand-sub">DHAKA // FASHION</span>
+        </div>
+      </a>
+
+      <div class="search-wrap">
+        <input id="searchInput" type="search" placeholder="Search panjabi, hoodies, tees, denim, kurti..." aria-label="Search fashion items" />
+      </div>
+
+      <div class="header-actions">
+        <button id="themeToggle" class="btn-icon" type="button" aria-label="Toggle Light/Dark theme" title="Switch White / Black Theme">
+          <span id="themeIcon">🌙</span>
+          <span id="themeLabel" class="hide-sm">Dark</span>
+        </button>
+        <button id="cartBtn" class="btn-cart" type="button">
+          Bag <span id="cartCount" class="cart-badge">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Sub Navigation -->
+  <nav class="subnav">
+    <div class="container subnav-inner" id="subnavCats"></div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="top" class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-pill">SEASON 2026 // DHAKA EDIT</span>
+        <h1>Modern Style, Crafted for Bangladesh.</h1>
+        <p>From crisp cotton panjabis and heavyweight winter hoodies to everyday streetwear &amp; festive wear — transparent ৳ pricing, instant discount badges, and Cash on Delivery across all 64 districts.</p>
+        <div class="hero-ctas">
+          <a href="#catalog" class="btn-primary">Shop New Arrivals</a>
+          <a href="#featured" class="btn-outline">View Best Sellers</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>৳70</strong><span>Inside Dhaka</span></div>
+          <div><strong>৳130</strong><span>Outside Dhaka</span></div>
+          <div><strong>64</strong><span>Districts COD</span></div>
+        </div>
+      </div>
+      <div class="hero-card-wrap">
+        <div class="hero-card">
+          <span class="save-badge">SAVE 22%</span>
+          <img id="heroFeatureImg" src="" alt="Featured DeshThread Outfit" />
+          <div class="hero-card-info">
+            <span class="cat-tag">FEATURED DROP</span>
+            <h3>Midnight Heritage Panjabi</h3>
+            <div class="price-row">
+              <span class="price-now">৳1,890</span>
+              <span class="price-old">৳2,450</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Products Row -->
+  <section id="featured" class="container section">
+    <div class="section-head">
+      <div>
+        <span class="kicker">CURATED PICKS</span>
+        <h2>Featured Collection</h2>
+      </div>
+      <span class="muted">Swipe or browse top-selling looks</span>
+    </div>
+    <div id="featuredGrid" class="featured-row"></div>
+  </section>
+
+  <!-- Full Catalog with Filter & Sort -->
+  <section id="catalog" class="container section">
+    <div class="filter-bar">
+      <div class="filter-left">
+        <label>
+          <span>Category</span>
+          <select id="categoryFilter"></select>
+        </label>
+        <label>
+          <span>Sort</span>
+          <select id="sortFilter">
+            <option value="featured">Popularity</option>
+            <option value="price-asc">Price: Low to High</option>
+            <option value="price-desc">Price: High to Low</option>
+            <option value="discount">Biggest Discount</option>
+          </select>
+        </label>
+      </div>
+      <div class="filter-right">
+        <span id="productCount" class="muted"></span>
+      </div>
+    </div>
+
+    <div id="productGrid" class="product-grid"></div>
+  </section>
+
+  <!-- Social Proof Banner -->
+  <section class="proof-banner">
+    <div class="container proof-grid">
+      <div><strong>1,200+</strong><span>Happy Shoppers</span></div>
+      <div><strong>4.9★</strong><span>Average Rating</span></div>
+      <div><strong>100%</strong><span>Quality Checked</span></div>
+      <div><strong>7 Days</strong><span>Size Exchange</span></div>
+    </div>
+  </section>
+
+  <!-- Why Choose DeshThread -->
+  <section class="container section">
+    <div class="section-head">
+      <div>
+        <span class="kicker">THE PROMISE</span>
+        <h2>Why Shop DeshThread</h2>
+      </div>
+    </div>
+    <div class="why-grid">
+      <div class="why-card"><strong>Premium Fabrics</strong><p>Breathable combed cotton, brushed fleece &amp; tailored cuts built for BD weather.</p></div>
+      <div class="why-card"><strong>Cash on Delivery</strong><p>Pay only when your parcel arrives at your doorstep — no advance needed.</p></div>
+      <div class="why-card"><strong>Express Dispatch</strong><p>1–2 days inside Dhaka Metro, 2–4 business days nationwide.</p></div>
+      <div class="why-card"><strong>Easy Size Swap</strong><p>Wrong fit? Request a quick size exchange within 7 days of delivery.</p></div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>DeshThread</strong>
+        <p class="muted">Contemporary Clothing &amp; Fashion — Dhaka, Bangladesh</p>
+      </div>
+      <div class="footer-meta">
+        <span>Cash on Delivery • bKash • Nagad</span>
+        <span>© <span id="footerYear"></span> DeshThread</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Cart Slide-Over Drawer -->
+  <div id="backdrop" class="backdrop" hidden></div>
+  <aside id="cartDrawer" class="drawer" hidden aria-label="Shopping Bag">
+    <div class="drawer-head">
+      <h3>Your Shopping Bag</h3>
+      <button id="closeCartBtn" class="icon-close" type="button" aria-label="Close bag">&times;</button>
+    </div>
+    <div id="cartItems" class="drawer-body"></div>
+    <div class="drawer-foot">
+      <div class="checkout-selects">
+        <select id="deliveryZone" aria-label="Delivery zone">
+          <option value="dhaka">Inside Dhaka (৳70)</option>
+          <option value="outside">Outside Dhaka (৳130)</option>
+        </select>
+        <select id="paymentMethod" aria-label="Payment method">
+          <option value="Cash on Delivery">Cash on Delivery</option>
+          <option value="bKash">bKash</option>
+          <option value="Nagad">Nagad</option>
+        </select>
+      </div>
+      <div class="totals">
+        <div><span>Subtotal</span><strong id="subtotalVal">৳0</strong></div>
+        <div><span>Delivery</span><strong id="shippingVal">৳0</strong></div>
+        <div class="grand"><span>Total Payable</span><strong id="totalVal">৳0</strong></div>
+      </div>
+      <form id="checkoutForm" class="checkout-form">
+        <input name="fullName" placeholder="Full Name" required />
+        <input name="phone" placeholder="Mobile Number (01XXXXXXXXX)" required />
+        <input name="address" placeholder="House, Road, Area, District" required />
+        <button type="submit" class="btn-primary full">Place COD Order</button>
+      </form>
+      <div id="orderConfirm" class="order-confirm" hidden></div>
+    </div>
+  </aside>
+
+  <div id="toast" class="toast" hidden></div>
+  <script src="js/products.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
