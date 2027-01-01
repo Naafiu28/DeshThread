@@ -1,144 +1,239 @@
 <!doctype html>
-<html lang="en" data-theme="light">
+<html lang="en" data-root="">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>DeshThread — Contemporary Dhaka Atelier</title>
-  <meta name="description" content="DeshThread — Premium Bangladeshi fashion, heritage panjabi, winter outerwear &amp; streetwear with Cash on Delivery across 64 districts." />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/styles.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DeshThread: clothes from Bangladeshi cloth</title>
+  <meta name="description" content="Panjabi, kurti, winter wear, gamcha and kantha. Turn every piece all the way round before you buy, then pay cash on delivery in any of the 64 districts.">
+  <link rel="canonical" href="https://naafiu28.github.io/DeshThread/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="DeshThread: clothes from Bangladeshi cloth">
+  <meta property="og:description" content="Panjabi, kurti, winter wear, gamcha and kantha. Turn every piece all the way round before you buy, then pay cash on delivery in any of the 64 districts.">
+  <meta property="og:url" content="https://naafiu28.github.io/DeshThread/">
+  <meta property="og:image" content="https://naafiu28.github.io/DeshThread/assets/images/share.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/images/icon-180.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="preload" href="assets/fonts/anek-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <script>try{var t=localStorage.getItem("deshthread_theme_v2")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");document.documentElement.dataset.theme=t}catch(e){document.documentElement.dataset.theme="light"}</script>
+  <link rel="stylesheet" href="assets/css/site.css">
 </head>
 <body>
-  <!-- Subtle Top Ticker -->
-  <div class="announcement">
-    <span>COMPLIMENTARY DELIVERY OVER ৳2,500</span>
-    <span class="dot">•</span>
-    <span>DHAKA EXPRESS 24–48H</span>
-    <span class="dot">•</span>
-    <span>CASH ON DELIVERY IN 64 DISTRICTS</span>
-  </div>
-
-  <!-- Sticky Glass Header -->
-  <header class="header">
-    <div class="container header-inner">
-      <a href="#/" class="brand" data-nav="/">
-        <span class="brand-mark">DT</span>
-        <span class="brand-text">
-          <strong>DESHTHREAD</strong>
-          <small>DHAKA ATELIER</small>
-        </span>
-      </a>
-
-      <nav class="main-nav" aria-label="Primary navigation">
-        <a href="#/" data-nav="/">Home</a>
-        <a href="#/shop" data-nav="/shop">Shop</a>
-        <a href="#/lookbook" data-nav="/lookbook">Lookbook</a>
-        <a href="#/about" data-nav="/about">Our Story</a>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-row">
+      <button class="round only-small" type="button" data-open="menu" aria-label="Open menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.500 7.500h17M3.500 16.500h17"/></svg></button>
+      <a class="brand" href="index.html" aria-label="DeshThread home">DeshThread</a>
+      <nav class="top-nav" aria-label="Main">
+        <a href="shop.html">Shop</a>
+        <a href="lookbook.html">Lookbook</a>
+        <a href="story.html">How it's made</a>
+        <a href="delivery.html">Delivery</a>
       </nav>
-
-      <div class="header-actions">
-        <button id="themeToggle" class="icon-pill" type="button" aria-label="Switch Light or Dark Theme">
-          <span id="themeIcon" aria-hidden="true">☾</span>
-          <span id="themeLabel" class="hide-sm">Dark</span>
-        </button>
-        <button id="cartBtn" class="bag-btn" type="button" aria-label="Open Shopping Bag">
-          <span>Bag</span>
-          <span id="cartCount" class="bag-count">0</span>
-        </button>
+      <div class="top-tools">
+        <button class="round" type="button" data-open="search" aria-label="Search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg></button>
+        <button class="round" type="button" data-theme-toggle aria-label="Switch to black theme"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.500"/><path d="M12 3.500a8.500 8.500 0 0 1 0 17z" fill="currentColor"/></svg></button>
+        <button class="bag-btn" type="button" data-open="bag"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l1 12.5H4z"/><path d="M8.5 10.500V7a3.500 3.500 0 0 1 7 0v3.500"/></svg><span>Bag</span> <b data-bag-count>0</b></button>
       </div>
     </div>
   </header>
 
-  <!-- Dynamic Multipage Root -->
-  <main id="appRoot" class="app-root"></main>
+  <main id="main">
+    <section class="hero" data-hero='[{"id":"dt-2","slug":"ivory-jamdani-panjabi","name":"Ivory Jamdani Panjabi","line":"Ivory cotton with gold jamdani motifs scattered from collar to hem.","price":2150,"was":2690},{"id":"dt-7","slug":"nakshi-kurti","name":"Nakshi Stitch Kurti","line":"Madder red cotton edged in white running stitch.","price":1790,"was":2290},{"id":"dt-4","slug":"quilted-bomber","name":"Quilted Bomber Jacket","line":"Navy quilted shell with an orange lining.","price":2690,"was":3400},{"id":"dt-12","slug":"nakshi-kantha-shawl","name":"Nakshi Kantha Shawl","line":"Indigo shawl covered in kantha lotus rounds.","price":1950,"was":2450},{"id":"dt-3","slug":"bottle-green-hoodie","name":"Bottle Green Hoodie","line":"Heavy brushed fleece with a double-layer hood.","price":1490,"was":1950},{"id":"dt-9","slug":"kantha-sneakers","name":"Kantha Sneakers","line":"Black knit runners with stitched arcs on the side.","price":2290,"was":2890}]' aria-label="Featured pieces">
+      <p class="hero-word" aria-hidden="true"><span lang="bn">দেশ</span></p>
+      <div class="spin hero-spin" data-spin="dt-2"><img src="assets/products/dt-2/front.webp" width="960" height="1200" alt="Ivory Jamdani Panjabi, front" fetchpriority="high"></div>
+      <div class="wrap hero-copy">
+        <h1>Bangladeshi cloth, cut for now.</h1>
+        <div class="hero-piece" aria-live="polite">
+          <h2><a data-hero-link href="p/ivory-jamdani-panjabi.html">Ivory Jamdani Panjabi</a></h2>
+          <p data-hero-line>Ivory cotton with gold jamdani motifs scattered from collar to hem.</p>
+          <div data-hero-price><p class="price big"><strong>৳2,150</strong> <s><span class="sr">Regular price </span>৳2,690</s> <span class="save">Save ৳540</span></p></div>
+          <a class="btn" data-hero-cta href="p/ivory-jamdani-panjabi.html">See this piece</a>
+        </div>
+      </div>
+      <div class="wrap hero-rail">
+        <button class="round" type="button" data-hero-play aria-label="Pause"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.500 6v12M15.500 6v12"/></svg></button>
+        <div class="rail" role="group" aria-label="Choose a featured piece"><button type="button" data-hero-pick="0" aria-pressed="true"><img src="assets/products/dt-2/spin-00.webp" width="480" height="600" alt="Ivory Jamdani Panjabi"></button><button type="button" data-hero-pick="1" aria-pressed="false"><img src="assets/products/dt-7/spin-00.webp" width="480" height="600" alt="Nakshi Stitch Kurti"></button><button type="button" data-hero-pick="2" aria-pressed="false"><img src="assets/products/dt-4/spin-00.webp" width="480" height="600" alt="Quilted Bomber Jacket"></button><button type="button" data-hero-pick="3" aria-pressed="false"><img src="assets/products/dt-12/spin-00.webp" width="480" height="600" alt="Nakshi Kantha Shawl"></button><button type="button" data-hero-pick="4" aria-pressed="false"><img src="assets/products/dt-3/spin-00.webp" width="480" height="600" alt="Bottle Green Hoodie"></button><button type="button" data-hero-pick="5" aria-pressed="false"><img src="assets/products/dt-9/spin-00.webp" width="480" height="600" alt="Kantha Sneakers"></button></div>
+      </div>
+    </section>
 
-  <!-- Editorial Footer -->
-  <footer class="footer">
-    <div class="container footer-grid">
-      <div>
-        <div class="footer-brand">DESHTHREAD</div>
-        <p class="footer-copy">Tailored contemporary clothing, heritage cotton panjabis &amp; winter essentials crafted in Dhaka, Bangladesh.</p>
+    <section class="wrap block" aria-labelledby="cats">
+      <h2 id="cats" class="sr">Shop by category</h2>
+      <div class="cats">
+        <a class="cat tile-leaf" href="shop.html?category=panjabi"><span class="cat-name"><span lang="bn">পাঞ্জাবি</span><span>Panjabi</span></span><img src="assets/products/dt-2/front.webp" width="960" height="1200" alt="" loading="lazy" decoding="async"></a>
+        <a class="cat tile-marigold" href="shop.html?category=women"><span class="cat-name"><span lang="bn">মেয়েদের</span><span>Women</span></span><img src="assets/products/dt-7/front.webp" width="960" height="1200" alt="" loading="lazy" decoding="async"></a>
+        <a class="cat tile-alta" href="shop.html?category=winter"><span class="cat-name"><span lang="bn">শীত</span><span>Winter</span></span><img src="assets/products/dt-4/front.webp" width="960" height="1200" alt="" loading="lazy" decoding="async"></a>
+        <a class="cat tile-indigo" href="shop.html?category=street"><span class="cat-name"><span lang="bn">রোজকার</span><span>Street</span></span><img src="assets/products/dt-5/back.webp" width="960" height="1200" alt="" loading="lazy" decoding="async"></a>
+        <a class="cat tile-marigold" href="shop.html?category=shoes"><span class="cat-name"><span lang="bn">জুতা</span><span>Shoes</span></span><img src="assets/products/dt-9/front.webp" width="960" height="1200" alt="" loading="lazy" decoding="async"></a>
+        <a class="cat tile-leaf" href="shop.html?category=accessories"><span class="cat-name"><span lang="bn">অনুষঙ্গ</span><span>Scarves and bags</span></span><img src="assets/products/dt-11/front.webp" width="960" height="1200" alt="" loading="lazy" decoding="async"></a>
       </div>
-      <div class="footer-col">
-        <h4>Explore</h4>
-        <a href="#/">Home</a>
-        <a href="#/shop">Shop All</a>
-        <a href="#/lookbook">Seasonal Lookbook</a>
-        <a href="#/about">Our Story</a>
-      </div>
-      <div class="footer-col">
-        <h4>Categories</h4>
-        <a href="#/shop?cat=Panjabi">Panjabi</a>
-        <a href="#/shop?cat=Winter%20Wear">Winter Wear</a>
-        <a href="#/shop?cat=Streetwear">Streetwear</a>
-        <a href="#/shop?cat=Women%20%26%20Ethnic">Women &amp; Ethnic</a>
-      </div>
-      <div class="footer-col">
-        <h4>Service</h4>
-        <span>Cash on Delivery</span>
-        <span>bKash • Nagad</span>
-        <span>Inside Dhaka: ৳70</span>
-        <span>Outside Dhaka: ৳130</span>
-      </div>
+    </section>
+
+    <section class="wrap block" aria-labelledby="deals">
+      <div class="head"><h2 id="deals">Biggest savings</h2><a href="shop.html?sort=saving">See all 12 pieces</a></div>
+      <div class="grid ">
+      <article class="card" data-card="dt-5">
+        <a class="card-pic" href="p/desh-tee.html" tabindex="-1" aria-hidden="true">
+          <img src="assets/products/dt-5/spin-00.webp" width="480" height="600" alt="" loading="lazy" decoding="async">
+          <span class="tag">-27%</span>
+        </a>
+        <h3><a href="p/desh-tee.html">Desh Back-Print Tee</a></h3>
+        <p class="price "><strong>৳690</strong> <s><span class="sr">Regular price </span>৳950</s> <span class="save">Save ৳260</span></p>
+        <div class="card-buy" role="group" aria-label="Add Desh Back-Print Tee to bag"><span aria-hidden="true">Add</span><button type="button" data-add="dt-5" data-size="M" aria-label="Add size M">M</button><button type="button" data-add="dt-5" data-size="L" aria-label="Add size L">L</button><button type="button" data-add="dt-5" data-size="XL" aria-label="Add size XL">XL</button></div>
+      </article>
+      <article class="card" data-card="dt-10">
+        <a class="card-pic" href="p/waxed-crossbody.html" tabindex="-1" aria-hidden="true">
+          <img src="assets/products/dt-10/spin-00.webp" width="480" height="600" alt="" loading="lazy" decoding="async">
+          <span class="tag">-26%</span>
+        </a>
+        <h3><a href="p/waxed-crossbody.html">Waxed Canvas Crossbody</a></h3>
+        <p class="price "><strong>৳890</strong> <s><span class="sr">Regular price </span>৳1,200</s> <span class="save">Save ৳310</span></p>
+        <div class="card-buy" role="group" aria-label="Add Waxed Canvas Crossbody to bag"><span aria-hidden="true">Add</span><button type="button" data-add="dt-10" data-size="One size" aria-label="Add size One size">One size</button></div>
+      </article>
+      <article class="card" data-card="dt-3">
+        <a class="card-pic" href="p/bottle-green-hoodie.html" tabindex="-1" aria-hidden="true">
+          <img src="assets/products/dt-3/spin-00.webp" width="480" height="600" alt="" loading="lazy" decoding="async">
+          <span class="tag">-24%</span>
+        </a>
+        <h3><a href="p/bottle-green-hoodie.html">Bottle Green Hoodie</a></h3>
+        <p class="price "><strong>৳1,490</strong> <s><span class="sr">Regular price </span>৳1,950</s> <span class="save">Save ৳460</span></p>
+        <div class="card-buy" role="group" aria-label="Add Bottle Green Hoodie to bag"><span aria-hidden="true">Add</span><button type="button" data-add="dt-3" data-size="S" aria-label="Add size S">S</button><button type="button" data-add="dt-3" data-size="M" aria-label="Add size M">M</button><button type="button" data-add="dt-3" data-size="L" aria-label="Add size L">L</button><button type="button" data-add="dt-3" data-size="XL" aria-label="Add size XL">XL</button></div>
+      </article>
+      <article class="card" data-card="dt-11">
+        <a class="card-pic" href="p/gamcha-scarf.html" tabindex="-1" aria-hidden="true">
+          <img src="assets/products/dt-11/spin-00.webp" width="480" height="600" alt="" loading="lazy" decoding="async">
+          <span class="tag">-24%</span>
+        </a>
+        <h3><a href="p/gamcha-scarf.html">Gamcha Scarf</a></h3>
+        <p class="price "><strong>৳450</strong> <s><span class="sr">Regular price </span>৳590</s> <span class="save">Save ৳140</span></p>
+        <div class="card-buy" role="group" aria-label="Add Gamcha Scarf to bag"><span aria-hidden="true">Add</span><button type="button" data-add="dt-11" data-size="One size" aria-label="Add size One size">One size</button></div>
+      </article>
+      <article class="card" data-card="dt-1">
+        <a class="card-pic" href="p/midnight-panjabi.html" tabindex="-1" aria-hidden="true">
+          <img src="assets/products/dt-1/spin-00.webp" width="480" height="600" alt="" loading="lazy" decoding="async">
+          <span class="tag">-23%</span>
+        </a>
+        <h3><a href="p/midnight-panjabi.html">Midnight Panjabi</a></h3>
+        <p class="price "><strong>৳1,890</strong> <s><span class="sr">Regular price </span>৳2,450</s> <span class="save">Save ৳560</span></p>
+        <div class="card-buy" role="group" aria-label="Add Midnight Panjabi to bag"><span aria-hidden="true">Add</span><button type="button" data-add="dt-1" data-size="M" aria-label="Add size M">M</button><button type="button" data-add="dt-1" data-size="L" aria-label="Add size L">L</button><button type="button" data-add="dt-1" data-size="XL" aria-label="Add size XL">XL</button><button type="button" data-add="dt-1" data-size="XXL" aria-label="Add size XXL">XXL</button></div>
+      </article>
+      <article class="card" data-card="dt-6">
+        <a class="card-pic" href="p/cargo-joggers.html" tabindex="-1" aria-hidden="true">
+          <img src="assets/products/dt-6/spin-00.webp" width="480" height="600" alt="" loading="lazy" decoding="async">
+          <span class="tag">-23%</span>
+        </a>
+        <h3><a href="p/cargo-joggers.html">Cargo Joggers</a></h3>
+        <p class="price "><strong>৳1,350</strong> <s><span class="sr">Regular price </span>৳1,750</s> <span class="save">Save ৳400</span></p>
+        <div class="card-buy" role="group" aria-label="Add Cargo Joggers to bag"><span aria-hidden="true">Add</span><button type="button" data-add="dt-6" data-size="30" aria-label="Add size 30">30</button><button type="button" data-add="dt-6" data-size="32" aria-label="Add size 32">32</button><button type="button" data-add="dt-6" data-size="34" aria-label="Add size 34">34</button><button type="button" data-add="dt-6" data-size="36" aria-label="Add size 36">36</button></div>
+      </article>
+      <article class="card" data-card="dt-7">
+        <a class="card-pic" href="p/nakshi-kurti.html" tabindex="-1" aria-hidden="true">
+          <img src="assets/products/dt-7/spin-00.webp" width="480" height="600" alt="" loading="lazy" decoding="async">
+          <span class="tag">-22%</span>
+        </a>
+        <h3><a href="p/nakshi-kurti.html">Nakshi Stitch Kurti</a></h3>
+        <p class="price "><strong>৳1,790</strong> <s><span class="sr">Regular price </span>৳2,290</s> <span class="save">Save ৳500</span></p>
+        <div class="card-buy" role="group" aria-label="Add Nakshi Stitch Kurti to bag"><span aria-hidden="true">Add</span><button type="button" data-add="dt-7" data-size="S" aria-label="Add size S">S</button><button type="button" data-add="dt-7" data-size="M" aria-label="Add size M">M</button><button type="button" data-add="dt-7" data-size="L" aria-label="Add size L">L</button><button type="button" data-add="dt-7" data-size="XL" aria-label="Add size XL">XL</button></div>
+      </article>
+      <article class="card" data-card="dt-4">
+        <a class="card-pic" href="p/quilted-bomber.html" tabindex="-1" aria-hidden="true">
+          <img src="assets/products/dt-4/spin-00.webp" width="480" height="600" alt="" loading="lazy" decoding="async">
+          <span class="tag">-21%</span>
+        </a>
+        <h3><a href="p/quilted-bomber.html">Quilted Bomber Jacket</a></h3>
+        <p class="price "><strong>৳2,690</strong> <s><span class="sr">Regular price </span>৳3,400</s> <span class="save">Save ৳710</span></p>
+        <div class="card-buy" role="group" aria-label="Add Quilted Bomber Jacket to bag"><span aria-hidden="true">Add</span><button type="button" data-add="dt-4" data-size="M" aria-label="Add size M">M</button><button type="button" data-add="dt-4" data-size="L" aria-label="Add size L">L</button><button type="button" data-add="dt-4" data-size="XL" aria-label="Add size XL">XL</button></div>
+      </article>
     </div>
-    <div class="container footer-bottom">
-      <span>© <span id="footerYear"></span> DeshThread Dhaka Atelier.</span>
-      <span>7-Day Hassle-Free Size Exchange</span>
+    </section>
+
+    <section class="look tile-marigold" id="boishakh" aria-labelledby="look-boishakh">
+      <div class="look-pics" style="--n:2"><a href="p/nakshi-kurti.html"><img src="assets/products/dt-7/angle.webp" width="960" height="1200" alt="Nakshi Stitch Kurti" loading="lazy" decoding="async"></a><a href="p/gamcha-scarf.html"><img src="assets/products/dt-11/angle.webp" width="960" height="1200" alt="Gamcha Scarf" loading="lazy" decoding="async"></a></div>
+      <div class="look-copy">
+        <p class="look-bn"><span lang="bn">পহেলা বৈশাখ</span></p>
+        <h2 id="look-boishakh">Pohela Boishakh</h2>
+        <p>Red and white all day. Tie the gamcha at the wrist or wear it long.</p>
+        <ul><li><a href="p/nakshi-kurti.html">Nakshi Stitch Kurti</a> <span>৳1,790</span></li><li><a href="p/gamcha-scarf.html">Gamcha Scarf</a> <span>৳450</span></li></ul>
+      </div>
+    </section>
+
+    <section class="wrap block quote" aria-labelledby="dq">
+      <div>
+        <h2 id="dq">What will delivery cost you?</h2>
+        <p>Pick your district. You pay the rider in cash, or with bKash or Nagad.</p>
+      </div>
+      <form class="quote-form" data-quote>
+        <label for="district">District</label>
+        <select id="district" name="district"><option value="">Choose a district</option><option>Bagerhat</option><option>Bandarban</option><option>Barguna</option><option>Barishal</option><option>Bhola</option><option>Bogura</option><option>Brahmanbaria</option><option>Chandpur</option><option>Chapainawabganj</option><option>Chattogram</option><option>Chuadanga</option><option>Cox's Bazar</option><option>Cumilla</option><option>Dhaka</option><option>Dinajpur</option><option>Faridpur</option><option>Feni</option><option>Gaibandha</option><option>Gazipur</option><option>Gopalganj</option><option>Habiganj</option><option>Jamalpur</option><option>Jashore</option><option>Jhalokathi</option><option>Jhenaidah</option><option>Joypurhat</option><option>Khagrachhari</option><option>Khulna</option><option>Kishoreganj</option><option>Kurigram</option><option>Kushtia</option><option>Lakshmipur</option><option>Lalmonirhat</option><option>Madaripur</option><option>Magura</option><option>Manikganj</option><option>Meherpur</option><option>Moulvibazar</option><option>Munshiganj</option><option>Mymensingh</option><option>Naogaon</option><option>Narail</option><option>Narayanganj</option><option>Narsingdi</option><option>Natore</option><option>Netrokona</option><option>Nilphamari</option><option>Noakhali</option><option>Pabna</option><option>Panchagarh</option><option>Patuakhali</option><option>Pirojpur</option><option>Rajbari</option><option>Rajshahi</option><option>Rangamati</option><option>Rangpur</option><option>Satkhira</option><option>Shariatpur</option><option>Sherpur</option><option>Sirajganj</option><option>Sunamganj</option><option>Sylhet</option><option>Tangail</option><option>Thakurgaon</option></select>
+        <output for="district" data-quote-out>Free on every order of ৳2,500 or more.</output>
+      </form>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="gamcha" aria-hidden="true"></div>
+    <div class="wrap foot-grid">
+      <div>
+        <p class="foot-brand">DeshThread <span lang="bn">দেশথ্রেড</span></p>
+        <p>Clothes drawn from Bangladeshi cloth: jamdani, gamcha and nakshi kantha.</p>
+        <p class="note">This is a demo store. Orders are saved in your browser only; nothing is charged or shipped.</p>
+      </div>
+      <nav aria-label="Categories">
+        <h2>Shop</h2>
+        <a href="shop.html?category=panjabi">Panjabi</a>
+        <a href="shop.html?category=women">Women</a>
+        <a href="shop.html?category=winter">Winter</a>
+        <a href="shop.html?category=street">Street</a>
+        <a href="shop.html?category=shoes">Shoes</a>
+        <a href="shop.html?category=accessories">Scarves and bags</a>
+      </nav>
+      <nav aria-label="Help">
+        <h2>Help</h2>
+        <a href="delivery.html">Delivery and exchange</a>
+        <a href="orders.html">Your orders</a>
+        <a href="story.html">How it's made</a>
+        <a href="https://github.com/Naafiu28/DeshThread">Source code</a>
+      </nav>
     </div>
   </footer>
 
-  <!-- Backdrop & Slide-Over Shopping Bag -->
-  <div id="backdrop" class="backdrop" hidden></div>
-  <aside id="cartDrawer" class="drawer" hidden aria-label="Shopping Bag" role="dialog" aria-modal="true">
-    <div class="drawer-head">
-      <div>
-        <span class="kicker">CHECKOUT</span>
-        <h3>Shopping Bag</h3>
-      </div>
-      <button id="closeCartBtn" class="close-btn" type="button" aria-label="Close shopping bag">
-        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
-          <line x1="18" y1="6" x2="6" y2="18"></line>
-          <line x1="6" y1="6" x2="18" y2="18"></line>
-        </svg>
-      </button>
-    </div>
+  <dialog class="sheet sheet-left" id="menu" aria-label="Menu">
+    <div class="sheet-head"><h2>Menu</h2><button class="round" type="button" data-close aria-label="Close menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5.500 5.500 13 13m0-13-13 13"/></svg></button></div>
+    <nav class="menu-links" aria-label="Menu">
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="lookbook.html">Lookbook</a>
+        <a href="story.html">How it's made</a>
+        <a href="delivery.html">Delivery</a>
+        <a href="orders.html">Your orders</a>
+    </nav>
+    <ul class="menu-cats">
+      <li><a href="shop.html?category=panjabi"><span lang="bn">পাঞ্জাবি</span> Panjabi</a></li>
+      <li><a href="shop.html?category=women"><span lang="bn">মেয়েদের</span> Women</a></li>
+      <li><a href="shop.html?category=winter"><span lang="bn">শীত</span> Winter</a></li>
+      <li><a href="shop.html?category=street"><span lang="bn">রোজকার</span> Street</a></li>
+      <li><a href="shop.html?category=shoes"><span lang="bn">জুতা</span> Shoes</a></li>
+      <li><a href="shop.html?category=accessories"><span lang="bn">অনুষঙ্গ</span> Scarves and bags</a></li>
+    </ul>
+  </dialog>
 
-    <div id="cartItems" class="drawer-body"></div>
+  <dialog class="sheet" id="bag" aria-label="Shopping bag">
+    <div class="sheet-head"><h2>Your bag</h2><button class="round" type="button" data-close aria-label="Close bag"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5.500 5.500 13 13m0-13-13 13"/></svg></button></div>
+    <div class="sheet-body" data-bag-lines></div>
+    <div class="sheet-foot" data-bag-foot></div>
+  </dialog>
 
-    <div class="drawer-foot">
-      <div class="form-row">
-        <select id="deliveryZone" aria-label="Delivery Zone">
-          <option value="dhaka">Inside Dhaka — ৳70</option>
-          <option value="outside">Outside Dhaka — ৳130</option>
-        </select>
-        <select id="paymentMethod" aria-label="Payment Method">
-          <option value="Cash on Delivery">Cash on Delivery</option>
-          <option value="bKash">bKash</option>
-          <option value="Nagad">Nagad</option>
-        </select>
-      </div>
+  <dialog class="search" id="search" aria-label="Search">
+    <form action="shop.html" role="search">
+      <label for="q">Search the store</label>
+      <div class="search-row"><input id="q" name="q" type="search" autocomplete="off" placeholder="panjabi, gamcha, hoodie"><button class="btn" type="submit">Search</button><button class="round" type="button" data-close aria-label="Close search"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5.500 5.500 13 13m0-13-13 13"/></svg></button></div>
+    </form>
+    <div class="search-hits" data-search-hits aria-live="polite"></div>
+  </dialog>
 
-      <div class="totals">
-        <div><span>Subtotal</span><strong id="subtotalVal">৳0</strong></div>
-        <div><span>Delivery</span><strong id="shippingVal">৳0</strong></div>
-        <div class="grand"><span>Total Payable</span><strong id="totalVal">৳0</strong></div>
-      </div>
-
-      <form id="checkoutForm" class="checkout-form">
-        <input name="fullName" placeholder="Full Name" required />
-        <input name="phone" placeholder="Mobile Number (01XXXXXXXXX)" required />
-        <input name="address" placeholder="House, Road, Area, District" required />
-        <button type="submit" class="btn-solid full">Confirm COD Order</button>
-      </form>
-      <div id="orderConfirm" class="order-confirm" hidden></div>
-    </div>
-  </aside>
-
-  <div id="toast" class="toast" hidden role="status" aria-live="polite"></div>
-
-  <script src="js/products.js"></script>
-  <script src="js/app.js"></script>
+  <div class="toast" role="status" aria-live="polite" data-toast></div>
+  <script type="module" src="assets/js/site.js"></script>
 </body>
 </html>
