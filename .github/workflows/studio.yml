@@ -1,0 +1,39 @@
+name: Studio
+
+# Shoots products on GitHub's machines, one job each, and leaves the pictures as a download.
+# To use it: Actions > Studio > Run workflow, and name the products, for example ["dt-4", "prod-101"].
+on:
+  workflow_dispatch:
+    inputs:
+      products:
+        description: Product ids, as a JSON list
+        default: '["dt-2"]'
+  pull_request:
+    paths: ["studio/**"]
+
+permissions:
+  contents: read
+
+jobs:
+  shoot:
+    strategy:
+      fail-fast: false
+      matrix:
+        product: ${{ fromJSON(inputs.products || '["prod-402"]') }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install --quiet numpy scipy matplotlib pillow opencv-python-headless
+      - name: Build the cloth simulator and the path tracer
+        working-directory: studio
+        run: |
+          g++ -O3 -march=native -ffast-math -fopenmp -std=c++17 -o sim sim.cpp
+          g++ -O3 -march=native -ffast-math -fopenmp -std=c++17 -o trace trace.cpp
+      - run: python studio/studio.py shots "${{ matrix.product }}"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.product }}
+          path: shots/${{ matrix.product }}/*.webp

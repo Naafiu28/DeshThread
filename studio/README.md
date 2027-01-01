@@ -27,3 +27,5 @@ python studio.py shots dt-2
 ```
 
 The pictures land in `shots/dt-2/`. Copy them to `assets/products/dt-2/` and run `python scripts/images.py` to refresh the share image.
+
+On GitHub you can do the same without a computer of your own: **Actions > Studio > Run workflow**, and name the products. `glb.py` exports the runner as a small 3D model, which DiDixCZAR uses in its home page.

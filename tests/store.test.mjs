@@ -1,5 +1,6 @@
 // The bag's arithmetic, the catalogue, and every link and picture on every page.
 import assert from "node:assert/strict";
+import { createHash } from "node:crypto";
 import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { dirname, join, normalize } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -54,6 +55,11 @@ test("every product has a fair saving, sizes, and a full set of photographs", ()
     assert.ok(p.was > p.price && p.sizes.length, p.id);
     for (const shot of ["front", "angle", "back", "detail", ...Array.from({ length: 24 }, (_, i) => `spin-${String(i).padStart(2, "0")}`)]) assert.ok(existsSync(join(ROOT, `assets/products/${p.id}/${shot}.webp`)), `${p.id}/${shot}`);
   }
+});
+
+test("every product has its own share picture", () => {
+  const pictures = products.map((p) => createHash("sha256").update(readFileSync(join(ROOT, `assets/products/${p.id}/share.jpg`))).digest("hex"));
+  assert.equal(new Set(pictures).size, products.length);
 });
 
 test("every link and picture on every page leads somewhere", () => {

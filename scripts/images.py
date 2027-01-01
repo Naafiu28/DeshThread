@@ -24,7 +24,8 @@ with sync_playwright() as p:
     def shot(html, out, size=(1200, 630), **kw):
         g.set_viewport_size({"width": size[0], "height": size[1]})
         (ROOT / "_shot.html").write_text("<!doctype html><meta charset=utf-8>" + FONTS + html)
-        g.goto(f"http://127.0.0.1:{srv.server_port}/_shot.html"); g.evaluate("document.fonts.ready"); g.wait_for_timeout(120)
+        g.goto(f"http://127.0.0.1:{srv.server_port}/_shot.html?{out}"); g.evaluate("document.fonts.ready"); g.wait_for_timeout(120)   # a new address each time, or Chrome shows the last page again
+        assert g.evaluate("[...document.images].every((i) => i.complete && i.naturalWidth)"), out
         g.screenshot(path=str(ROOT / out), **kw)
 
     for q in data["products"]:
