@@ -1,16 +1,27 @@
-name: Site CI (pytest)
+name: CI
+
 on:
   push:
-    branches: [ main ]
+    branches: [main]
   pull_request:
-    branches: [ main ]
+
+permissions:
+  contents: read
+
 jobs:
-  verify:
+  store:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: The pages match src/products.json
+        run: node scripts/build.mjs && git diff --exit-code
+      - name: Prices, delivery, links and pictures
+        run: node --test tests/*.test.mjs
       - uses: actions/setup-python@v5
         with:
-          python-version: '3.12'
-      - run: python -m pip install --upgrade pip pytest
-      - run: python -m pytest tests -v
+          python-version: "3.13"
+      - name: Shop in a real browser
+        run: pip install --quiet playwright && python tests/browser.py

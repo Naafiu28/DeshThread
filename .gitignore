@@ -1,8 +1,6 @@
 __pycache__/
-*.py[cod]
-.pytest_cache/
-.env
-.vscode/
-.idea/
 .DS_Store
-Thumbs.db
+_shot.html
+studio/sim
+studio/trace
+studio/shots/
